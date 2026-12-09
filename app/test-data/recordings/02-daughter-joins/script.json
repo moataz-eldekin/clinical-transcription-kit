@@ -1,0 +1,111 @@
+{
+  "voices": {
+    "Clinician": "eric",
+    "Patient": "alice",
+    "Family": "jessica"
+  },
+  "turns": [
+    {
+      "speaker": "Clinician",
+      "text": "Mrs. Duarte, it's good to see you. And you brought your daughter today.",
+      "start": 0.4,
+      "end": 3.99
+    },
+    {
+      "speaker": "Patient",
+      "text": "Yes, Carla drives me now. I don't like driving at night anymore.",
+      "start": 4.59,
+      "end": 8.14
+    },
+    {
+      "speaker": "Family",
+      "text": "Hi, doctor. I'm Carla. I wanted to come because Mom fell twice since the last visit.",
+      "start": 8.74,
+      "end": 12.95
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Thank you for telling me. Mrs. Duarte, can you tell me about the falls?",
+      "start": 13.55,
+      "end": 16.57
+    },
+    {
+      "speaker": "Patient",
+      "text": "The first time I tripped on the rug in the hallway. The second time I don't really remember.",
+      "start": 17.17,
+      "end": 21.95
+    },
+    {
+      "speaker": "Family",
+      "text": "The second one was at night. She got up to use the bathroom and we found her on the floor in the morning. She was cold but she didn't break anything.",
+      "start": 22.55,
+      "end": 30.12
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Did you hit your head either time?",
+      "start": 30.72,
+      "end": 32.18
+    },
+    {
+      "speaker": "Patient",
+      "text": "I don't think so.",
+      "start": 32.78,
+      "end": 33.86
+    },
+    {
+      "speaker": "Family",
+      "text": "She had a bruise on her left arm. No bump on her head that we saw.",
+      "start": 34.46,
+      "end": 37.83
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Are you still taking the donepezil, 10 milligrams at night?",
+      "start": 38.43,
+      "end": 40.96
+    },
+    {
+      "speaker": "Patient",
+      "text": "Every night. Carla puts it in the pill box.",
+      "start": 41.56,
+      "end": 44.54
+    },
+    {
+      "speaker": "Family",
+      "text": "She also started a sleeping pill from the urgent care, I think it's called zolpidem. That was about three weeks ago.",
+      "start": 45.14,
+      "end": 51.15
+    },
+    {
+      "speaker": "Clinician",
+      "text": "That's important. Zolpidem can make people unsteady at night, especially at 82. I'd like to stop it.",
+      "start": 51.75,
+      "end": 57.01
+    },
+    {
+      "speaker": "Patient",
+      "text": "But I won't sleep.",
+      "start": 57.61,
+      "end": 58.47
+    },
+    {
+      "speaker": "Clinician",
+      "text": "We'll work on sleep another way. I'll also order a home safety visit, and a physical therapist can work on your balance twice a week.",
+      "start": 59.07,
+      "end": 66.0
+    },
+    {
+      "speaker": "Family",
+      "text": "Can they look at the bathroom too? There's no grab bar.",
+      "start": 66.6,
+      "end": 69.67
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Yes, the home safety visit covers that. Let's see each other again in four weeks.",
+      "start": 70.27,
+      "end": 74.21
+    }
+  ]
+}

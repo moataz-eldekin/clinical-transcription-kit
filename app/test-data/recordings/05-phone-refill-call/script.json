@@ -1,0 +1,74 @@
+{
+  "voices": {
+    "Clinician": "sarah",
+    "Patient": "roger"
+  },
+  "turns": [
+    {
+      "speaker": "Clinician",
+      "text": "Riverside Family Medicine, this is Nina, one of the nurses. How can I help?",
+      "start": 0.4,
+      "end": 4.48
+    },
+    {
+      "speaker": "Patient",
+      "text": "Hi, I need refills on two of my medicines. My name is Walter Brooks.",
+      "start": 5.08,
+      "end": 8.62
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Can I have your date of birth, please?",
+      "start": 9.22,
+      "end": 10.71
+    },
+    {
+      "speaker": "Patient",
+      "text": "March 14th, 1956.",
+      "start": 11.31,
+      "end": 13.24
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Thank you, Mr. Brooks. Which medicines do you need?",
+      "start": 13.84,
+      "end": 16.5
+    },
+    {
+      "speaker": "Patient",
+      "text": "The levothyroxine, the 75 microgram one. And the atorvastatin, 40 milligrams.",
+      "start": 17.1,
+      "end": 22.51
+    },
+    {
+      "speaker": "Clinician",
+      "text": "I see both. Your last thyroid test was in June, so you're due for another one before the next refill. Which pharmacy?",
+      "start": 23.11,
+      "end": 29.77
+    },
+    {
+      "speaker": "Patient",
+      "text": "The Walgreens on Fifth Street.",
+      "start": 30.37,
+      "end": 31.75
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Okay. I'll send a 90 day supply of each to the Walgreens on Fifth. Can you come in for the blood test next week?",
+      "start": 32.35,
+      "end": 38.72
+    },
+    {
+      "speaker": "Patient",
+      "text": "Tuesday morning would work.",
+      "start": 39.32,
+      "end": 40.47
+    },
+    {
+      "speaker": "Clinician",
+      "text": "I'll put you down for Tuesday at 8:30. Nothing to eat after midnight before the test.",
+      "start": 41.07,
+      "end": 45.34
+    }
+  ]
+}

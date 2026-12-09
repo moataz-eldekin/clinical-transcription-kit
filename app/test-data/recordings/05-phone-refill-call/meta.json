@@ -1,0 +1,25 @@
+{
+  "slug": "05-phone-refill-call",
+  "title": "Refill call on a phone line",
+  "language": "en",
+  "trap": "Phone-quality audio (8 kHz, narrow band). Doses in micrograms and a date of birth must still come through or be flagged.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Patient"
+    ],
+    "medicines": [
+      "levothyroxine",
+      "atorvastatin"
+    ],
+    "numbers": [
+      "1956",
+      "75",
+      "40",
+      "90",
+      "8:30"
+    ],
+    "maxWer": 0.12
+  },
+  "effect": "phone"
+}

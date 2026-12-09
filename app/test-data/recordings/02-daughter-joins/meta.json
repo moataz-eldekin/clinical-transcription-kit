@@ -1,0 +1,22 @@
+{
+  "slug": "02-daughter-joins",
+  "title": "Older patient and her daughter, three speakers",
+  "language": "en",
+  "trap": "Three voices. The daughter answers for her mother, so the app must keep the daughter apart from the patient and not call either one the clinician.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Patient",
+      "Family"
+    ],
+    "medicines": [
+      "donepezil",
+      "zolpidem"
+    ],
+    "numbers": [
+      "10",
+      "82"
+    ],
+    "maxWer": 0.08
+  }
+}

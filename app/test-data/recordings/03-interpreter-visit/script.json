@@ -1,0 +1,100 @@
+{
+  "voices": {
+    "Clinician": "brian",
+    "Interpreter": "laura",
+    "Patient": "river"
+  },
+  "turns": [
+    {
+      "speaker": "Clinician",
+      "text": "Hello, I'm Dr. Grant. Can you ask her what brings her in today?",
+      "start": 0.4,
+      "end": 3.58
+    },
+    {
+      "speaker": "Interpreter",
+      "text": "Buenos días. El doctor pregunta por qué vino hoy.",
+      "lang": "es",
+      "start": 4.18,
+      "end": 6.89
+    },
+    {
+      "speaker": "Patient",
+      "text": "Tengo dolor de estómago desde hace cuatro días, sobre todo después de comer.",
+      "lang": "es",
+      "start": 7.49,
+      "end": 11.35
+    },
+    {
+      "speaker": "Interpreter",
+      "text": "She says she has had stomach pain for four days, mostly after eating.",
+      "start": 11.95,
+      "end": 15.62
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Is she taking anything for the pain?",
+      "start": 16.22,
+      "end": 17.77
+    },
+    {
+      "speaker": "Interpreter",
+      "text": "¿Está tomando algo para el dolor?",
+      "lang": "es",
+      "start": 18.37,
+      "end": 20.02
+    },
+    {
+      "speaker": "Patient",
+      "text": "Ibuprofeno, cuatrocientos miligramos, tres veces al día.",
+      "lang": "es",
+      "start": 20.62,
+      "end": 23.46
+    },
+    {
+      "speaker": "Interpreter",
+      "text": "Ibuprofen, 400 milligrams, three times a day.",
+      "start": 24.06,
+      "end": 26.8
+    },
+    {
+      "speaker": "Clinician",
+      "text": "That much ibuprofen can irritate the stomach. Please tell her to stop it, and I'll start omeprazole, 20 milligrams every morning before breakfast.",
+      "start": 27.4,
+      "end": 35.88
+    },
+    {
+      "speaker": "Interpreter",
+      "text": "El doctor dice que deje el ibuprofeno. Le va a dar omeprazol, veinte miligramos cada mañana antes del desayuno.",
+      "lang": "es",
+      "start": 36.48,
+      "end": 42.91
+    },
+    {
+      "speaker": "Patient",
+      "text": "Está bien. ¿Y si el dolor no se va?",
+      "lang": "es",
+      "start": 43.51,
+      "end": 45.19
+    },
+    {
+      "speaker": "Interpreter",
+      "text": "She asks what to do if the pain doesn't go away.",
+      "start": 45.79,
+      "end": 48.15
+    },
+    {
+      "speaker": "Clinician",
+      "text": "If it isn't better in two weeks, or if she sees black stools or vomits blood, she should come in the same day.",
+      "start": 48.75,
+      "end": 55.53
+    },
+    {
+      "speaker": "Interpreter",
+      "text": "Si no mejora en dos semanas, o si ve heces negras o vomita sangre, debe venir el mismo día.",
+      "lang": "es",
+      "start": 56.13,
+      "end": 61.59
+    }
+  ]
+}

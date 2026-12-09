@@ -1,0 +1,37 @@
+{
+  "slug": "07-medication-review",
+  "title": "Medication review with ten hard names",
+  "language": "en",
+  "trap": "Ten medicines in a row, several of them easy to mishear (empagliflozin, levetiracetam, hydroxychloroquine). Each must come through spelled right or be flagged with a suggestion.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Patient"
+    ],
+    "medicines": [
+      "empagliflozin",
+      "apixaban",
+      "levetiracetam",
+      "hydroxychloroquine",
+      "tamsulosin",
+      "metoprolol",
+      "gabapentin",
+      "sertraline",
+      "glargine",
+      "montelukast"
+    ],
+    "numbers": [
+      "10",
+      "5",
+      "500",
+      "200",
+      "0.4",
+      "50",
+      "300",
+      "100",
+      "24",
+      "2000"
+    ],
+    "maxWer": 0.08
+  }
+}

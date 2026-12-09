@@ -1,0 +1,25 @@
+{
+  "slug": "08-cross-talk",
+  "title": "Fast cross-talk at a child's visit",
+  "language": "en",
+  "trap": "A worried parent talks over the clinician. Speaker changes land mid-sentence, so the app must flag the switches it is unsure about and still get the weight and the antibiotic dose.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Patient"
+    ],
+    "medicines": [
+      "amoxicillin"
+    ],
+    "numbers": [
+      "102.4",
+      "18",
+      "8",
+      "10",
+      "24",
+      "48",
+      "72"
+    ],
+    "maxWer": 0.1
+  }
+}

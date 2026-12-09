@@ -1,0 +1,74 @@
+{
+  "voices": {
+    "Clinician": "jessica",
+    "Patient": "brian"
+  },
+  "turns": [
+    {
+      "speaker": "Clinician",
+      "text": "So Leo has had a fever since Sunday. What was the highest temperature you",
+      "start": 0.4,
+      "end": 4.67
+    },
+    {
+      "speaker": "Patient",
+      "text": "102.4, last night. And he's pulling at his right ear, he wouldn't sleep at all.",
+      "start": 4.32,
+      "end": 9.03
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Okay. Is he drinking?",
+      "start": 9.63,
+      "end": 10.82
+    },
+    {
+      "speaker": "Patient",
+      "text": "Juice, yes, but not much milk. Is it an ear infection? His sister had one in May and",
+      "start": 10.97,
+      "end": 16.04
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Let me look first. Yes, the right ear drum is red and bulging. That's an ear infection.",
+      "start": 15.64,
+      "end": 21.75
+    },
+    {
+      "speaker": "Patient",
+      "text": "I knew it. Do we need antibiotics this time?",
+      "start": 21.85,
+      "end": 23.94
+    },
+    {
+      "speaker": "Clinician",
+      "text": "With a fever this high and that ear, yes. He weighs 18 kilos today, so the amoxicillin dose is 8 milliliters, twice a day, for 10 days.",
+      "start": 24.54,
+      "end": 34.33
+    },
+    {
+      "speaker": "Patient",
+      "text": "Eight, twice a",
+      "start": 34.43,
+      "end": 36.18
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Twice a day, morning and night, with food if it upsets his stomach.",
+      "start": 35.88,
+      "end": 39.32
+    },
+    {
+      "speaker": "Patient",
+      "text": "Got it. Can he go to daycare?",
+      "start": 39.92,
+      "end": 41.16
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Once he's been fever free for 24 hours. If he's not better in 48 to 72 hours, call us.",
+      "start": 41.76,
+      "end": 47.09
+    }
+  ]
+}

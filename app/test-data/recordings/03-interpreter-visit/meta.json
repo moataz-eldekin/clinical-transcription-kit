@@ -1,0 +1,23 @@
+{
+  "slug": "03-interpreter-visit",
+  "title": "Interpreter visit, English and Spanish",
+  "language": "en",
+  "trap": "The patient and half of the interpreter's lines are in Spanish while the recording is sent as English. The app must flag the Spanish parts as another language instead of passing them off as English.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Interpreter",
+      "Patient"
+    ],
+    "medicines": [
+      "ibuprofen",
+      "omeprazole"
+    ],
+    "numbers": [
+      "400",
+      "20"
+    ],
+    "maxWer": 0.12,
+    "otherLanguageTurns": true
+  }
+}

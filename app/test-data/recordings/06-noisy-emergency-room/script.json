@@ -1,0 +1,74 @@
+{
+  "voices": {
+    "Clinician": "liam",
+    "Patient": "laura"
+  },
+  "turns": [
+    {
+      "speaker": "Clinician",
+      "text": "Hi, I'm Dr. Shaw, one of the emergency doctors. Tell me about the chest pain.",
+      "start": 0.4,
+      "end": 4.47
+    },
+    {
+      "speaker": "Patient",
+      "text": "It started about an hour ago while I was carrying groceries. It feels like pressure, right here in the middle.",
+      "start": 5.07,
+      "end": 10.56
+    },
+    {
+      "speaker": "Clinician",
+      "text": "On a scale of zero to ten, how bad is it right now?",
+      "start": 11.16,
+      "end": 13.89
+    },
+    {
+      "speaker": "Patient",
+      "text": "About a seven. It was a nine when it started.",
+      "start": 14.49,
+      "end": 16.48
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Does it go anywhere, like your arm, jaw or back?",
+      "start": 17.08,
+      "end": 19.63
+    },
+    {
+      "speaker": "Patient",
+      "text": "A little into my left arm.",
+      "start": 20.23,
+      "end": 21.44
+    },
+    {
+      "speaker": "Clinician",
+      "text": "The paramedics gave you aspirin, 325 milligrams, and one nitroglycerin, 0.4 milligrams under the tongue. Did the nitroglycerin help?",
+      "start": 22.04,
+      "end": 31.93
+    },
+    {
+      "speaker": "Patient",
+      "text": "A little. It went from nine to seven.",
+      "start": 32.53,
+      "end": 34.41
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Your first troponin is back and it's normal, but one test isn't enough. We'll repeat it in three hours and keep you on the heart monitor.",
+      "start": 35.01,
+      "end": 42.07
+    },
+    {
+      "speaker": "Patient",
+      "text": "Am I having a heart attack?",
+      "start": 42.67,
+      "end": 43.9
+    },
+    {
+      "speaker": "Clinician",
+      "text": "We don't know yet. That's why we're repeating the test. If the pain gets worse, press the call button right away.",
+      "start": 44.5,
+      "end": 50.12
+    }
+  ]
+}

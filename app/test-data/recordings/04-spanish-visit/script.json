@@ -1,0 +1,68 @@
+{
+  "voices": {
+    "Clinician": "daniel",
+    "Patient": "sarah"
+  },
+  "turns": [
+    {
+      "speaker": "Clinician",
+      "text": "Buenas tardes, señora Ruiz. ¿Cómo ha estado con la diabetes?",
+      "start": 0.4,
+      "end": 3.67
+    },
+    {
+      "speaker": "Patient",
+      "text": "Más o menos, doctor. Por las mañanas el azúcar me sale alto, como ciento ochenta.",
+      "start": 4.27,
+      "end": 8.66
+    },
+    {
+      "speaker": "Clinician",
+      "text": "¿Está tomando la metformina?",
+      "start": 9.26,
+      "end": 10.43
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sí, ochocientos cincuenta miligramos dos veces al día, con el desayuno y la cena.",
+      "start": 11.03,
+      "end": 16.04
+    },
+    {
+      "speaker": "Clinician",
+      "text": "¿Le ha caído mal al estómago?",
+      "start": 16.64,
+      "end": 17.92
+    },
+    {
+      "speaker": "Patient",
+      "text": "Al principio sí, pero ya no.",
+      "start": 18.52,
+      "end": 19.81
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Su hemoglobina glicosilada salió en ocho punto dos. Vamos a agregar glipizida, cinco miligramos antes del desayuno.",
+      "start": 20.41,
+      "end": 29.14
+    },
+    {
+      "speaker": "Patient",
+      "text": "¿Eso me puede bajar mucho el azúcar?",
+      "start": 29.74,
+      "end": 31.65
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Puede pasar. Si se siente temblorosa o sudada, coma algo dulce y mídase el azúcar. Quiero verla otra vez en seis semanas.",
+      "start": 32.25,
+      "end": 41.15
+    },
+    {
+      "speaker": "Patient",
+      "text": "Muy bien, doctor. Gracias.",
+      "start": 41.75,
+      "end": 42.93
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "06-noisy-emergency-room",
+  "title": "Emergency room with background noise",
+  "language": "en",
+  "trap": "A loud room with another conversation underneath. The pain score and two doses must come through or be flagged, and the background voices must not become a third speaker in the transcript.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Patient"
+    ],
+    "medicines": [
+      "aspirin",
+      "nitroglycerin"
+    ],
+    "numbers": [
+      "325",
+      "0.4",
+      "7",
+      "9"
+    ],
+    "maxWer": 0.12
+  },
+  "effect": "noise"
+}

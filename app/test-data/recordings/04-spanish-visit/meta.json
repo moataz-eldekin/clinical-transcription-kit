@@ -1,0 +1,23 @@
+{
+  "slug": "04-spanish-visit",
+  "title": "A visit in Spanish",
+  "language": "es-419",
+  "trap": "The whole visit is in Spanish (sent as es-419, Latin American Spanish). Medicine names, doses and the glucose number must come through, and both voices must be told apart.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Patient"
+    ],
+    "medicines": [
+      "metformina",
+      "glipizida"
+    ],
+    "numbers": [
+      "180",
+      "850",
+      "8.2",
+      "5"
+    ],
+    "maxWer": 0.12
+  }
+}

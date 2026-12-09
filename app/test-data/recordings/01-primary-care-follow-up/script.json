@@ -1,0 +1,98 @@
+{
+  "voices": {
+    "Clinician": "matilda",
+    "Patient": "bill"
+  },
+  "turns": [
+    {
+      "speaker": "Clinician",
+      "text": "Good morning, Mr. Hale. What brings you in today?",
+      "start": 0.4,
+      "end": 2.98
+    },
+    {
+      "speaker": "Patient",
+      "text": "Just the blood pressure check. And I need a refill on my pills before the end of the month.",
+      "start": 3.58,
+      "end": 8.12
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Your blood pressure today is 148 over 92. Last time it was 142 over 88. Have you been taking the lisinopril every day?",
+      "start": 8.72,
+      "end": 17.57
+    },
+    {
+      "speaker": "Patient",
+      "text": "Most days. I take the 20 milligrams in the morning. I probably missed three or four days this month.",
+      "start": 18.17,
+      "end": 24.17
+    },
+    {
+      "speaker": "Clinician",
+      "text": "What makes you miss it?",
+      "start": 24.77,
+      "end": 25.79
+    },
+    {
+      "speaker": "Patient",
+      "text": "Weekends, mostly. I'm not on my usual schedule, and I just forget.",
+      "start": 26.39,
+      "end": 30.75
+    },
+    {
+      "speaker": "Clinician",
+      "text": "That's common. A weekly pill box helps a lot of people. Any headaches, dizziness, or swelling in your ankles?",
+      "start": 31.35,
+      "end": 37.63
+    },
+    {
+      "speaker": "Patient",
+      "text": "No headaches. My ankles get a little puffy at night, but they're fine by the morning.",
+      "start": 38.23,
+      "end": 43.01
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Your A1c came back at 6.8, so your sugar is close to where we want it. You weigh 212 pounds today, down from 218.",
+      "start": 43.61,
+      "end": 52.1
+    },
+    {
+      "speaker": "Patient",
+      "text": "I've been walking after dinner. My wife makes me.",
+      "start": 52.7,
+      "end": 55.59
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Keep doing that. I'd like to add amlodipine, 5 milligrams once a day, and keep the lisinopril at 20. Any questions about that?",
+      "start": 56.19,
+      "end": 63.86
+    },
+    {
+      "speaker": "Patient",
+      "text": "Will the new one make me dizzy?",
+      "start": 64.46,
+      "end": 65.88
+    },
+    {
+      "speaker": "Clinician",
+      "text": "It can cause some ankle swelling, so tell me if that gets worse. Dizziness is less common. Check your pressure at home three times a week and write it down.",
+      "start": 66.48,
+      "end": 75.41
+    },
+    {
+      "speaker": "Patient",
+      "text": "Okay. I have the cuff from the pharmacy.",
+      "start": 76.01,
+      "end": 78.61
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Great. I'll see you back in three months, and we'll repeat the A1c then.",
+      "start": 79.21,
+      "end": 83.02
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "01-primary-care-follow-up",
+  "title": "Primary care follow-up, two speakers",
+  "language": "en",
+  "trap": "The baseline: a clean two-person visit. Blood pressure, A1c, weight and two doses must come through exactly.",
+  "expect": {
+    "speakers": [
+      "Clinician",
+      "Patient"
+    ],
+    "medicines": [
+      "lisinopril",
+      "amlodipine"
+    ],
+    "numbers": [
+      "148",
+      "92",
+      "20",
+      "6.8",
+      "212",
+      "218",
+      "5"
+    ],
+    "maxWer": 0.08
+  }
+}

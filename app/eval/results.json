@@ -1,0 +1,206 @@
+[
+ {
+  "slug": "01-primary-care-follow-up",
+  "language": "en",
+  "seconds": 83.064995,
+  "wer": {
+   "pass": true,
+   "detail": "2.5% (max 8%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "100% of words · Clinician, Patient"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "lisinopril ✓, amlodipine ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "148 ✓, 92 ✓, 20 ✓, 6.8 ✓, 212 flagged → 212, 218 flagged → 218, 5 ✓"
+  },
+  "flags": 5,
+  "cost": 0.006922082916666667,
+  "ms": 3923,
+  "pass": true
+ },
+ {
+  "slug": "02-daughter-joins",
+  "language": "en",
+  "seconds": 74.21575,
+  "wer": {
+   "pass": true,
+   "detail": "1.2% (max 8%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "95% as Sully labeled them, 100% after the app's 3 speaker suggestions · Clinician, Patient, Family"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "donepezil ✓, zolpidem ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "10 ✓, 82 ✓"
+  },
+  "flags": 4,
+  "cost": 0.006184645833333334,
+  "ms": 4119,
+  "pass": true
+ },
+ {
+  "slug": "03-interpreter-visit",
+  "language": "en → es",
+  "seconds": 55.445,
+  "wer": {
+   "pass": true,
+   "detail": "2.2% (max 12%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "70% as Sully labeled them, 100% after the app's 4 speaker suggestions · Clinician, Patient, Interpreter"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "ibuprofen ✓, omeprazole ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "400 ✓, 20 ✓"
+  },
+  "language2": {
+   "pass": true,
+   "detail": "as en: 6/7 es turns flagged, re-run as es offered; re-run as es: 0 missing-speech flags left"
+  },
+  "flags": 6,
+  "cost": 0.00984030725,
+  "ms": 7634,
+  "pass": true
+ },
+ {
+  "slug": "04-spanish-visit",
+  "language": "es-419",
+  "seconds": 42.89,
+  "wer": {
+   "pass": true,
+   "detail": "8.6% (max 12%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "100% of words · Clinician, Patient"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "metformina ✓, glipizida ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "180 ✓, 850 ✓, 8.2 ✓, 5 ✓"
+  },
+  "flags": 2,
+  "cost": 0.0035741666666666665,
+  "ms": 3529,
+  "pass": true
+ },
+ {
+  "slug": "05-phone-refill-call",
+  "language": "en",
+  "seconds": 45.260437,
+  "wer": {
+   "pass": true,
+   "detail": "5.3% (max 12%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "100% of words · Clinician, Patient"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "levothyroxine ✓, atorvastatin ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "1956 ✓, 75 ✓, 40 ✓, 90 ✓, 8:30 ✓"
+  },
+  "flags": 1,
+  "cost": 0.0037717030833333337,
+  "ms": 4187,
+  "pass": true
+ },
+ {
+  "slug": "06-noisy-emergency-room",
+  "language": "en",
+  "seconds": 50.000877,
+  "wer": {
+   "pass": true,
+   "detail": "1.9% (max 12%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "100% of words · Clinician, Patient"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "aspirin ✓, nitroglycerin ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "325 ✓, 0.4 ✓, 7 ✓, 9 ✓"
+  },
+  "flags": 1,
+  "cost": 0.00416673975,
+  "ms": 3505,
+  "pass": true
+ },
+ {
+  "slug": "07-medication-review",
+  "language": "en",
+  "seconds": 69.77,
+  "wer": {
+   "pass": true,
+   "detail": "0.6% (max 8%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "100% of words · Clinician, Patient"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "empagliflozin ✓, apixaban ✓, levetiracetam ✓, hydroxychloroquine ✓, tamsulosin ✓, metoprolol ✓, gabapentin ✓, sertraline ✓, glargine ✓, montelukast ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "10 ✓, 5 ✓, 500 ✓, 200 ✓, 0.4 ✓, 50 ✓, 300 ✓, 100 ✓, 24 ✓, 2000 ✓"
+  },
+  "flags": 4,
+  "cost": 0.005814166666666666,
+  "ms": 4217,
+  "pass": true
+ },
+ {
+  "slug": "08-cross-talk",
+  "language": "en",
+  "seconds": 47.040688,
+  "wer": {
+   "pass": true,
+   "detail": "5.5% (max 10%)"
+  },
+  "speakers": {
+   "pass": true,
+   "detail": "99% of words · Clinician, Patient"
+  },
+  "medicines": {
+   "pass": true,
+   "detail": "amoxicillin ✓"
+  },
+  "numbers": {
+   "pass": true,
+   "detail": "102.4 ✓, 18 ✓, 8 ✓, 10 ✓, 24 ✓, 48 ✓, 72 ✓"
+  },
+  "flags": 1,
+  "cost": 0.003920057333333333,
+  "ms": 3257,
+  "pass": true
+ }
+]
