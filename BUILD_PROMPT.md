@@ -88,7 +88,7 @@ Every flag = {id, kind, at, until?, from?, to?, heard, message, suggestion?, mov
 ## 9. Sample recordings and demo mode
 
 Create test-data/recordings/<slug>/ with meta.json ({title, language, trap, effect?, expect {speakers, medicines, numbers, maxWer, otherLanguageTurns?}}), script.json (voices, and turns {speaker, text, lang?, start, end} with each line's time in the audio) and audio.mp3 (text-to-speech per line, silence trimmed, 0.6 s gaps; negative gaps overlap). Write these 8:
-1. Primary care follow-up: BP 148 over 92, lisinopril 20 mg, A1c 6.8, glucose "two twelve" and "two eighteen", amlodipine 5 mg.
+1. Primary care follow-up: BP 148 over 92, lisinopril 20 mg, A1c 6.8, a weight said as "two twelve" (down from "two eighteen"), amlodipine 5 mg.
 2. An older patient and her daughter (three voices): donepezil 10 mg, zolpidem, a weight of 82.
 3. An interpreter visit: clinician in English, patient in Spanish, interpreter in both; ibuprofen 400 mg, omeprazole 20 mg. Sent as English.
 4. A visit in Spanish (es-419): metformina 850, glipizida 5 mg, glucosa 180, A1c 8.2.

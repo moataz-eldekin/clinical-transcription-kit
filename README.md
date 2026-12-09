@@ -32,7 +32,7 @@ An open-source clinical transcription tool built on the [Sully API](https://sull
 **Built for developers.** Every Sully request (the Streaming token, the stream, the Transcription create, poll and delete) is logged with latency, status, request ID, audio seconds, cost and a copyable curl. Demo mode runs without keys. The role detection, the checks and the exports are pure functions with unit tests.
 
 <p>
-  <img src="docs/screenshots/flags.png" alt="The flags for a primary care visit: an unsure word, two doses to check, and two glucose readings said as two twelve and two eighteen with 212 and 218 suggested" width="400">
+  <img src="docs/screenshots/flags.png" alt="The flags for a primary care visit: an unsure word, two doses to check, and two weights said as two twelve and two eighteen with 212 and 218 suggested" width="400">
 </p>
 
 ## Two ways to use it
@@ -74,7 +74,7 @@ The medicine list (247 generic names) is in [`app/config/medicines.txt`](app/con
 
 | Recording | The trap |
 |---|---|
-| Primary care follow-up | The baseline: blood pressure, A1c, glucose said as "two twelve", two doses |
+| Primary care follow-up | The baseline: blood pressure, A1c, a weight said as "two twelve", two doses |
 | Older patient and her daughter | Three voices; the daughter answers for her mother |
 | Interpreter visit, English and Spanish | Sent as English, the Spanish is dropped; sent as English and Spanish, the interpreter's Spanish lands under the patient |
 | A visit in Spanish | Spanish medicine names and doses (metformina, glipizida 5 mg) |
@@ -103,7 +103,7 @@ What testing found and fixed along the way:
 - **Sully can group voices by language.** In the interpreted visit, the interpreter's Spanish went under the patient's speaker number. The app now flags a "patient" line right after the clinician and suggests giving it to the interpreter, up to the longest pause at a full stop.
 - **"es" and "es-419" are not the same.** A Spanish-only visit came back as one voice with `es` and two with `es-419`. The app offers `es-419` as Spanish, and the one-voice flag suggests it.
 - **Speaker changes run late.** The first word of a new speaker sometimes stayed with the previous one, so the mid-sentence check prefers the earlier boundary.
-- **Numbers as words.** "Two twelve" for a glucose of 212 and "08:30" for 8:30 both needed handling; the first is a flag with a suggestion, the second only a grading detail.
+- **Numbers as words.** "Two twelve" for a weight of 212 pounds and "08:30" for 8:30 both needed handling; the first is a flag with a suggestion, the second only a grading detail.
 - **Audio formats:** AAC (.m4a, .mp4) failed with Sully Transcription in an earlier kit's tests, so uploads of AAC are refused with a message to convert first. Recording in the browser keeps 16 kHz WAV.
 
 More in [`PROBE_NOTES.md`](PROBE_NOTES.md).

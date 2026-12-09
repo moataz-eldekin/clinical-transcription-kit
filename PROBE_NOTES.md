@@ -10,7 +10,7 @@ Probe audio: the eight sample recordings in `app/test-data/recordings/`, made wi
 - Sent as `es`, the same visit kept both languages and came back with three voices. But Sully grouped the voices partly by language: the interpreter's Spanish lines went under the patient's speaker number, and only the interpreter's English lines got their own. The app flags a "patient" line that comes right after the clinician as the interpreter relaying, and suggests the split.
 - A Spanish-only visit sent as `es` came back as one voice. Sent as `es-419` it came back as two, correctly. The app offers `es-419` as "Spanish" and `es` as "English and Spanish".
 - The language list accepts more codes than the docs show; `multi` was rejected with a 400.
-- Numbers often come back as words: "two twelve" (a glucose of 212), "twenty milligrams". Times can come back as "08:30". The app suggests 212 for "two twelve" and normalizes both sides before grading.
+- Numbers often come back as words: "two twelve" (a weight of 212 pounds), "twenty milligrams". Times can come back as "08:30". The app suggests 212 for "two twelve" and normalizes both sides before grading.
 - Speaker changes land a little late: the first word or two of a new speaker can stay with the previous one. The app's mid-sentence check prefers an earlier boundary for that reason.
 - Phone audio (8 kHz) and a loud room with a second conversation underneath both came through at under 6% word error rate; the background voices did not become a third speaker.
 - Same audio, same language: two runs on the same day gave the same words.
