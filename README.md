@@ -2,7 +2,7 @@
 
 An open-source clinical transcription tool built on the [Sully API](https://sully.ai/api). Record a visit in the browser or upload a recording, pick the language, and get a transcript with every word's time, speaker and confidence from [Sully Transcription](https://docs.sully.ai/transcription-v2.md), with live text from [Sully Streaming](https://docs.sully.ai/streaming-transcription.md) while you record. Plain code then works out who is who (clinician, patient, family, interpreter) and points the reviewer to what to listen to: speech with no words in the transcript, speaker changes in the wrong place, words that look like medicines but are not (checked against RxNorm), numbers that read two ways, and words Sully was unsure of. The reviewer clicks a word to hear it, fixes it or keeps it, and exports text, captions or JSON.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/clinical-transcription) (capped at 30 live Sully calls a day; after that the samples open their saved results), [video walkthrough](VIDEO_URL).
+**Try it:** [live demo](https://sullybuild.vercel.app/clinical-transcription) (capped at 30 live Sully calls a day; after that the samples open their saved results), [video walkthrough](https://youtu.be/85jIkEDGnzM).
 
 <p>
   <img src="docs/screenshots/review.png" alt="An interpreter visit transcribed as English and Spanish: the transcript with clinician, patient and interpreter, the timeline, and flags that say the interpreter's Spanish lines were put under the patient" width="820">
